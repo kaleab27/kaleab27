@@ -1,18 +1,21 @@
 ![Hi there 👋](/assets/img.png)
 
-# **I am Kaleab, Sofware Developer**
+# 👋 Hi, I’m Kaleab  
 
-I am currently learning, doing some freelancing and working on my personal projects side by side.
-Also a huge **anime** fan (🍥🍜🦊Naruto).
+## Software Engineer  
 
-- 🔭 I’m currently working on a Admin Dashboard for a church group in my University
-- 🌱 I’m currently learning how enterise tools such as git and redis are developed by implementing simplified versions of the tools myself.
-- 👯 I’m looking to collaborate on Open Source Projects
+Electrical and Computer Engineering graduate who enjoys building reliable and scalable software. I work across the stack and like understanding systems deeply — from frontend interfaces to backend architecture and the tools that power them.
 
+I’m naturally curious about how things work under the hood and often rebuild simplified versions of existing tools to sharpen my understanding.
 
-> **_DON'T COUNT THE DAYS, MAKE THE DAYS COUNT_**
->
-> -- <cite>Muhammad Ali</cite>
+Also a huge **anime** fan (🍥🍜🦊 Naruto).
+
+---
+
+> **“Don’t count the days, make the days count.”**  
+> — Muhammad Ali  
+
+---
 
 ### Contact Me
 
