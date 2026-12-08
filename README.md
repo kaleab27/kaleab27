@@ -1,4 +1,4 @@
-# 🚧 Repositories Temporarily Private
+# 🚧 Repositories are Temporarily Private
 
 Doing some housekeeping - cleaning up old code, tightening docs, and reorganizing things.
 
